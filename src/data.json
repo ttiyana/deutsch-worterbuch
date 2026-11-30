@@ -2168,6 +2168,100 @@
      "en": "I repeated the exercise three times until I was sure of it."
     }
    ]
+  },
+  {
+   "v": "anprobieren",
+   "en": "to try on (clothes)",
+   "theme": "Einkaufen & Reklamieren",
+   "konj2": "probierte an · würde anprobieren",
+   "konj2_note": "trennbar + regelmäßig — Partizip 'an·ge·probiert'",
+   "part2": "hat anprobiert",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Gestern habe ich im Laden zwei Hemden anprobiert.",
+     "en": "Yesterday I tried on two shirts in the shop."
+    }
+   ]
+  },
+  {
+   "v": "umtauschen",
+   "en": "to exchange (goods)",
+   "theme": "Einkaufen & Reklamieren",
+   "konj2": "tauschte um · würde umtauschen",
+   "konj2_note": "trennbar + regelmäßig — Partizip 'um·ge·tauscht'",
+   "part2": "hat umgetauscht",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Wir haben die defekte Lampe problemlos umgetauscht.",
+     "en": "We exchanged the defective lamp without any problems."
+    }
+   ]
+  },
+  {
+   "v": "sich beschweren",
+   "en": "to complain (über + Akkusativ)",
+   "theme": "Einkaufen & Reklamieren",
+   "konj2": "beschwerte sich · würde sich beschweren",
+   "konj2_note": "untrennbar, reflexiv — Partizip ohne ge-: 'beschwert'",
+   "part2": "hat sich beschwert",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Sie hat sich beim Kundendienst beschwert, weil die Lieferung zu spät kam.",
+     "en": "She complained to customer service because the delivery arrived too late."
+    },
+    {
+     "de": "Ich habe ein Ticket eröffnet und mich über den Fehler beschwert.",
+     "en": "I opened a ticket and complained about the error."
+    }
+   ]
+  },
+  {
+   "v": "stornieren",
+   "en": "to cancel (an order, a booking)",
+   "theme": "Einkaufen & Reklamieren",
+   "konj2": "stornierte · würde stornieren",
+   "konj2_note": "regelmäßig (Fremdwort), untrennbar — Konj II = Präteritum",
+   "part2": "hat storniert",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Ich habe die Bestellung storniert und neue Hardware bestellt.",
+     "en": "I cancelled the order and ordered new hardware."
+    }
+   ]
+  },
+  {
+   "v": "liefern",
+   "en": "to deliver",
+   "theme": "Einkaufen & Reklamieren",
+   "konj2": "lieferte · würde liefern",
+   "konj2_note": "regelmäßig — Konj II = Präteritum",
+   "part2": "hat geliefert",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Der Lieferant hat die neuen Laptops erst am Freitag geliefert.",
+     "en": "The supplier only delivered the new laptops on Friday."
+    }
+   ]
+  },
+  {
+   "v": "zurückbekommen",
+   "en": "to get back (money, something)",
+   "theme": "Einkaufen & Reklamieren",
+   "konj2": "bekäme zurück · würde zurückbekommen",
+   "konj2_note": "trennbar + unregelmäßig (bekommt zurück · bekam zurück)",
+   "part2": "hat zurückbekommen",
+   "irregular": true,
+   "sentences": [
+    {
+     "de": "Ich habe die Schuhe zurückgegeben und das Geld zurückbekommen.",
+     "en": "I returned the shoes and got the money back."
+    }
+   ]
   }
  ],
  "words": [
@@ -6751,9 +6845,9 @@
   }
  ],
  "stats": {
-  "verbs": 117,
+  "verbs": 123,
   "words": 589,
-  "sentences": 220,
+  "sentences": 227,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
@@ -6766,6 +6860,7 @@
    "Einkaufen",
    "Einkaufen & Bezahlen",
    "Einkaufen & Kochen",
+   "Einkaufen & Reklamieren",
    "Fehler finden & beheben",
    "Fehler finden & beheben (Debugging)",
    "Fehler melden & beheben (Bug-Tag)",
@@ -6793,5 +6888,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-11-27"
+ "updated": "2026-11-30"
 }
