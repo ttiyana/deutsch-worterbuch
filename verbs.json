@@ -2262,6 +2262,21 @@
           "en": "I returned the shoes and got the money back."
         }
       ]
+    },
+    {
+      "v": "renovieren",
+      "en": "to renovate",
+      "theme": "Wohnung & Umzug",
+      "konj2": "renovierte · würde renovieren",
+      "konj2_note": "regelmäßig — Konj II = Präteritum; untrennbar (Präfix re-), Partizip ohne ge-: 'renoviert'",
+      "part2": "hat renoviert",
+      "irregular": false,
+      "sentences": [
+        {
+          "de": "Sie hat die Küche drei Wochen lang renoviert.",
+          "en": "She renovated the kitchen for three weeks."
+        }
+      ]
     }
   ]
 }
