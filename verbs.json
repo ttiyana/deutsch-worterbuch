@@ -2277,6 +2277,93 @@
           "en": "She renovated the kitchen for three weeks."
         }
       ]
+    },
+    {
+      "v": "sich erkälten",
+      "en": "to catch a cold",
+      "theme": "Gesundheit & Arztbesuch",
+      "konj2": "erkältete sich · würde sich erkälten",
+      "konj2_note": "regelmäßig, reflexiv — Konj II = Präteritum; Perfekt mit haben: 'hat sich erkältet'",
+      "part2": "hat sich erkältet",
+      "irregular": false,
+      "sentences": [
+        {
+          "de": "Ich habe mich letzte Woche stark erkältet.",
+          "en": "I caught a bad cold last week."
+        }
+      ]
+    },
+    {
+      "v": "untersuchen",
+      "en": "to examine",
+      "theme": "Gesundheit & Arztbesuch",
+      "konj2": "untersuchte · würde untersuchen",
+      "konj2_note": "regelmäßig, untrennbar (Präfix un-) — Partizip ohne ge-: 'untersucht'",
+      "part2": "hat untersucht",
+      "irregular": false,
+      "sentences": [
+        {
+          "de": "Der Arzt hat mich gründlich untersucht.",
+          "en": "The doctor examined me thoroughly."
+        }
+      ]
+    },
+    {
+      "v": "verschreiben",
+      "en": "to prescribe",
+      "theme": "Gesundheit & Arztbesuch",
+      "konj2": "verschriebe · würde verschreiben",
+      "konj2_note": "unregelmäßig (verschreibt · verschrieb), untrennbar — Partizip ohne ge-: 'verschrieben'",
+      "part2": "hat verschrieben",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Er hat mir ein Antibiotikum verschrieben.",
+          "en": "He prescribed me an antibiotic."
+        },
+        {
+          "de": "Der Arzt hat mir gegen den Rücken mehr Bewegung verschrieben.",
+          "en": "The doctor prescribed more exercise for my back."
+        }
+      ]
+    },
+    {
+      "v": "sich ausruhen",
+      "en": "to rest",
+      "theme": "Gesundheit & Arztbesuch",
+      "konj2": "ruhte sich aus · würde sich ausruhen",
+      "konj2_note": "trennbar, regelmäßig, reflexiv — Partizip 'aus·ge·ruht'",
+      "part2": "hat sich ausgeruht",
+      "irregular": false,
+      "sentences": [
+        {
+          "de": "Danach habe ich mich zwei Tage im Bett ausgeruht.",
+          "en": "After that I rested in bed for two days."
+        },
+        {
+          "de": "Ich habe mich in der Mittagspause eine Viertelstunde ausgeruht.",
+          "en": "I rested for fifteen minutes during my lunch break."
+        }
+      ]
+    },
+    {
+      "v": "wehtun",
+      "en": "to hurt",
+      "theme": "Gesundheit & Arztbesuch",
+      "konj2": "täte weh · würde wehtun",
+      "konj2_note": "unregelmäßig (tut weh · tat weh), trennbar — Partizip 'weh·ge·tan'; Präsens fest: 'tut mir weh'",
+      "part2": "hat wehgetan",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Seit dem Joggen tut mir das Knie weh.",
+          "en": "My knee has been hurting since I went jogging."
+        },
+        {
+          "de": "Nach sechs Stunden Debugging tut mir der Rücken weh.",
+          "en": "After six hours of debugging my back hurts."
+        }
+      ]
     }
   ]
 }
