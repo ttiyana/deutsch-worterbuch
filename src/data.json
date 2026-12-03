@@ -2364,6 +2364,36 @@
      "en": "After six hours of debugging my back hurts."
     }
    ]
+  },
+  {
+   "v": "bestätigen",
+   "en": "to confirm",
+   "theme": "Termine, Meetings & Verschieben",
+   "konj2": "bestätigte · würde bestätigen",
+   "konj2_note": "regelmäßig, untrennbar (Präfix be-) — Partizip ohne ge-: 'bestätigt'",
+   "part2": "hat bestätigt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Wir haben den Termin per E-Mail bestätigt.",
+     "en": "We confirmed the appointment by email."
+    }
+   ]
+  },
+  {
+   "v": "zusammenfassen",
+   "en": "to summarize, to sum up",
+   "theme": "Termine, Meetings & Verschieben",
+   "konj2": "fasste zusammen · würde zusammenfassen",
+   "konj2_note": "trennbar + regelmäßig — Partizip 'zusammen·ge·fasst', das ge- sitzt in der Mitte",
+   "part2": "hat zusammengefasst",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Der Reviewer hat meine Änderungen in drei Punkten zusammengefasst.",
+     "en": "The reviewer summarized my changes in three points."
+    }
+   ]
   }
  ],
  "words": [
@@ -6947,9 +6977,9 @@
   }
  ],
  "stats": {
-  "verbs": 129,
+  "verbs": 131,
   "words": 589,
-  "sentences": 236,
+  "sentences": 238,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
@@ -6982,6 +7012,7 @@
    "Technik",
    "Telefonieren",
    "Termine machen, verschieben, absagen",
+   "Termine, Meetings & Verschieben",
    "Termine, Änderungen & Probleme lösen",
    "Umzug & Wohnung einrichten",
    "Unterwegs & Arbeitsweg",
@@ -6992,5 +7023,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
