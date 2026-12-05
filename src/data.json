@@ -2394,6 +2394,25 @@
      "en": "The reviewer summarized my changes in three points."
     }
    ]
+  },
+  {
+   "v": "suchen",
+   "en": "to search, to look for (nach + Dativ)",
+   "theme": "Wohnung suchen & Umzug",
+   "konj2": "suchte · würde suchen",
+   "konj2_note": "regelmäßig — Konj II = Präteritum; mit 'nach' + Dativ",
+   "part2": "hat gesucht",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Ich habe lange nach einer Wohnung mit Balkon gesucht.",
+     "en": "I looked for an apartment with a balcony for a long time."
+    },
+    {
+     "de": "Ich habe im Backlog nach einem passenden Ticket gesucht.",
+     "en": "I searched the backlog for a suitable ticket."
+    }
+   ]
   }
  ],
  "words": [
@@ -6977,9 +6996,9 @@
   }
  ],
  "stats": {
-  "verbs": 131,
+  "verbs": 132,
   "words": 589,
-  "sentences": 238,
+  "sentences": 240,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
@@ -7019,9 +7038,10 @@
    "Unterwegs & Termine",
    "Wochenende & Freizeit",
    "Wohnung & Umzug",
+   "Wohnung suchen & Umzug",
    "Wohnungssuche & Umzug",
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-03"
+ "updated": "2026-12-05"
 }
