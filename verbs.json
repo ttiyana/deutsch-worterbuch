@@ -2413,6 +2413,29 @@
           "en": "I searched the backlog for a suitable ticket."
         }
       ]
+    },
+    {
+      "v": "funktionieren",
+      "en": "to work, to function",
+      "theme": "Wochenstart im Büro & Homeoffice",
+      "konj2": "funktionierte · würde funktionieren",
+      "konj2_note": "regelmäßig (Fremdwort auf -ieren) — Partizip ohne ge-: 'funktioniert'",
+      "part2": "hat funktioniert",
+      "irregular": false,
+      "sentences": [
+        {
+          "de": "Der Wecker hat heute Morgen leider nicht funktioniert.",
+          "en": "Unfortunately the alarm clock didn't work this morning."
+        },
+        {
+          "de": "Bis 17 Uhr habe ich alle Tickets erledigt — und der Build hat wieder funktioniert.",
+          "en": "By 5 p.m. I had all the tickets done — and the build was working again."
+        },
+        {
+          "de": "Ich habe das Meeting vorbereitet und alle Dateien hochgeladen — alles hat funktioniert.",
+          "en": "I prepared the meeting and uploaded all the files — everything worked."
+        }
+      ]
     }
   ]
 }
