@@ -2436,6 +2436,40 @@
           "en": "I prepared the meeting and uploaded all the files — everything worked."
         }
       ]
+    },
+    {
+      "v": "verlieren",
+      "en": "to lose",
+      "theme": "Suchen & Finden",
+      "konj2": "verlöre · würde verlieren",
+      "konj2_note": "unregelmäßig (verliert · verlor), untrennbar (Präfix ver-) — Perfekt mit haben, Partizip ohne ge-: 'verloren'",
+      "part2": "hat verloren",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Gestern habe ich mein Handy im Bus verloren.",
+          "en": "Yesterday I lost my phone on the bus."
+        }
+      ]
+    },
+    {
+      "v": "verschwinden",
+      "en": "to disappear, to vanish",
+      "theme": "Suchen & Finden",
+      "konj2": "verschwände · würde verschwinden",
+      "konj2_note": "unregelmäßig (verschwindet · verschwand), Perfekt mit sein — Zustandswechsel, Partizip ohne ge-: 'verschwunden'",
+      "part2": "ist verschwunden",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Meine Sonnenbrille ist schon wieder verschwunden — wie immer.",
+          "en": "My sunglasses have disappeared again — as always."
+        },
+        {
+          "de": "Nach dem Deploy ist der Bug plötzlich verschwunden — und niemand hat die Ursache entdeckt.",
+          "en": "After the deploy the bug suddenly disappeared — and nobody discovered the cause."
+        }
+      ]
     }
   ]
 }
