@@ -2470,6 +2470,33 @@
      "en": "After the deploy the bug suddenly disappeared — and nobody discovered the cause."
     }
    ]
+  },
+  {
+   "v": "schmecken",
+   "en": "to taste (good), to taste like",
+   "theme": "Kochen & Essen",
+   "konj2": "schmeckte · würde schmecken",
+   "konj2_note": "regelmäßig — Konj II = Präteritum; mit Dativ: 'Das Essen hat mir geschmeckt.'",
+   "part2": "hat geschmeckt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Das neue Rezept habe ich schon zweimal probiert — es hat echt gut geschmeckt.",
+     "en": "I've already tried the new recipe twice — it really tasted good."
+    },
+    {
+     "de": "Die Suppe hat ohne Salz nach nichts geschmeckt.",
+     "en": "The soup tasted of nothing without salt."
+    },
+    {
+     "de": "Zum Team-Lunch habe ich ein neues Restaurant probiert — das Essen hat wirklich gut geschmeckt.",
+     "en": "For the team lunch I tried a new restaurant — the food really tasted good."
+    },
+    {
+     "de": "Ich habe meine Kollegen zum Mittagessen eingeladen und Nudeln gekocht — es hat super geschmeckt.",
+     "en": "I invited my colleagues for lunch and cooked pasta — it tasted great."
+    }
+   ]
   }
  ],
  "words": [
@@ -7053,9 +7080,9 @@
   }
  ],
  "stats": {
-  "verbs": 135,
+  "verbs": 136,
   "words": 589,
-  "sentences": 246,
+  "sentences": 250,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
@@ -7102,5 +7129,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
