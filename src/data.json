@@ -2497,6 +2497,21 @@
      "en": "I invited my colleagues for lunch and cooked pasta — it tasted great."
     }
    ]
+  },
+  {
+   "v": "packen",
+   "en": "to pack",
+   "theme": "Wochenende & Reisen",
+   "konj2": "packte · würde packen",
+   "konj2_note": "regelmäßig — Konj II = Präteritum",
+   "part2": "hat gepackt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Meinen Rucksack habe ich gestern Abend gepackt.",
+     "en": "I packed my backpack yesterday evening."
+    }
+   ]
   }
  ],
  "words": [
@@ -7080,9 +7095,9 @@
   }
  ],
  "stats": {
-  "verbs": 136,
+  "verbs": 137,
   "words": 589,
-  "sentences": 250,
+  "sentences": 251,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
@@ -7122,6 +7137,7 @@
    "Unterwegs & Arbeitsweg",
    "Unterwegs & Termine",
    "Wochenende & Freizeit",
+   "Wochenende & Reisen",
    "Wochenstart im Büro & Homeoffice",
    "Wohnung & Umzug",
    "Wohnung suchen & Umzug",
@@ -7129,5 +7145,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
