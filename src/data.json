@@ -2512,6 +2512,21 @@
      "en": "I packed my backpack yesterday evening."
     }
    ]
+  },
+  {
+   "v": "mergen",
+   "en": "to merge (a branch)",
+   "theme": "Code-Review & Bugfixing",
+   "konj2": "mergte · würde mergen",
+   "konj2_note": "regelmäßig — Konj II = Präteritum; im Joballtag meist 'würde mergen'",
+   "part2": "hat gemergt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Nach dem letzten Test habe ich den Branch in main gemergt.",
+     "en": "After the last test I merged the branch into main."
+    }
+   ]
   }
  ],
  "words": [
@@ -7095,14 +7110,15 @@
   }
  ],
  "stats": {
-  "verbs": 137,
+  "verbs": 138,
   "words": 589,
-  "sentences": 251,
+  "sentences": 252,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
    "Bugfixing & Release",
    "Büro & Wochenstart",
+   "Code-Review & Bugfixing",
    "Code-Review & Bugs beheben",
    "Code-Review & Software-Entwicklung",
    "Der Arbeitsweg",
@@ -7145,5 +7161,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-15"
 }
