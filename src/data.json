@@ -2527,6 +2527,25 @@
      "en": "After the last test I merged the branch into main."
     }
    ]
+  },
+  {
+   "v": "vergessen",
+   "en": "to forget",
+   "theme": "Haushalt & Kochen",
+   "konj2": "vergaße · würde vergessen",
+   "konj2_note": "unregelmäßig (vergisst · vergaß), untrennbar (Präfix ver-) — Perfekt mit haben, Partizip ohne ge-: 'vergessen'",
+   "part2": "hat vergessen",
+   "irregular": true,
+   "sentences": [
+    {
+     "de": "Gestern habe ich meine Wäsche gewaschen — und den roten Pullover leider vergessen.",
+     "en": "Yesterday I washed my laundry — and unfortunately forgot the red sweater."
+    },
+    {
+     "de": "Die Änderung habe ich hochgeladen, aber den zweiten Branch habe ich vergessen.",
+     "en": "I uploaded the change, but I forgot the second branch."
+    }
+   ]
   }
  ],
  "words": [
@@ -7110,9 +7129,9 @@
   }
  ],
  "stats": {
-  "verbs": 138,
+  "verbs": 139,
   "words": 589,
-  "sentences": 252,
+  "sentences": 254,
   "themes": [
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
@@ -7136,6 +7155,7 @@
    "Gesundheit & Arztbesuch",
    "Gesundheit & Erholung",
    "Haushalt",
+   "Haushalt & Kochen",
    "Haushalt & Ordnung",
    "Kochen & Essen",
    "Kochen, essen und bestellen",
@@ -7161,5 +7181,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-17"
 }
