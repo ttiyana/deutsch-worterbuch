@@ -2546,6 +2546,29 @@
           "en": "I uploaded the change, but I forgot the second branch."
         }
       ]
+    },
+    {
+      "v": "einsteigen",
+      "en": "to get in, to board (a train, a bus)",
+      "theme": "Unterwegs & Pendeln",
+      "konj2": "stiege ein · würde einsteigen",
+      "konj2_note": "trennbar + unregelmäßig (steigt ein · stieg ein), Perfekt mit sein — 'in' + Akkusativ: in die S-Bahn einsteigen",
+      "part2": "ist eingestiegen",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Dann bin ich schnell eingestiegen und habe mir einen Fensterplatz gesucht.",
+          "en": "Then I quickly got on and found myself a window seat."
+        },
+        {
+          "de": "Ich bin in die S-Bahn eingestiegen und in Oerlikon umgestiegen.",
+          "en": "I got on the S-Bahn and changed trains in Oerlikon."
+        },
+        {
+          "de": "Heute Morgen bin ich in die falsche S-Bahn eingestiegen — zum Glück konnte ich in Oerlikon umsteigen.",
+          "en": "This morning I got on the wrong S-Bahn — luckily I was able to change in Oerlikon."
+        }
+      ]
     }
   ]
 }
