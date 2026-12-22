@@ -2569,6 +2569,21 @@
           "en": "This morning I got on the wrong S-Bahn — luckily I was able to change in Oerlikon."
         }
       ]
+    },
+    {
+      "v": "bringen",
+      "en": "to bring, to take (something somewhere)",
+      "theme": "Einkaufen & Kochen in der Weihnachtszeit",
+      "konj2": "brächte · würde bringen",
+      "konj2_note": "unregelmäßig (bringt · brachte) — Konj II mit Umlaut: 'brächte'",
+      "part2": "hat gebracht",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Ich habe den Sekt schon in den Kühlschrank gebracht.",
+          "en": "I've already put the sparkling wine in the fridge."
+        }
+      ]
     }
   ]
 }
