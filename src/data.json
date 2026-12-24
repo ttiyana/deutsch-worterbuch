@@ -2584,6 +2584,40 @@
      "en": "I've already put the sparkling wine in the fridge."
     }
    ]
+  },
+  {
+   "v": "besuchen",
+   "en": "to visit",
+   "theme": "Anreise & Besuch zu Weihnachten",
+   "konj2": "besuchte · würde besuchen",
+   "konj2_note": "regelmäßig, untrennbar (Präfix be-) — Konj II = Präteritum, Partizip ohne ge-: 'besucht'",
+   "part2": "hat besucht",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Am Nachmittag haben wir meine Großeltern besucht.",
+     "en": "In the afternoon we visited my grandparents."
+    },
+    {
+     "de": "Zwei Kollegen haben diese Woche den Kunden in Zürich besucht.",
+     "en": "Two colleagues visited the client in Zurich this week."
+    }
+   ]
+  },
+  {
+   "v": "abholen",
+   "en": "to pick up (someone, something)",
+   "theme": "Anreise & Besuch zu Weihnachten",
+   "konj2": "holte ab · würde abholen",
+   "konj2_note": "trennbar + regelmäßig — Partizip 'ab·ge·holt', die Vorsilbe bleibt vorne: 'abgeholt'",
+   "part2": "hat abgeholt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Mein Bruder hat uns vom Bahnhof abgeholt.",
+     "en": "My brother picked us up at the station."
+    }
+   ]
   }
  ],
  "words": [
@@ -7167,10 +7201,11 @@
   }
  ],
  "stats": {
-  "verbs": 141,
+  "verbs": 143,
   "words": 589,
-  "sentences": 258,
+  "sentences": 261,
   "themes": [
+   "Anreise & Besuch zu Weihnachten",
    "Arbeit & Meetings",
    "Bug-Tag: Finden & Beheben",
    "Bugfixing & Release",
@@ -7221,5 +7256,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }
