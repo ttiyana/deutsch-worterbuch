@@ -2618,6 +2618,51 @@
      "en": "My brother picked us up at the station."
     }
    ]
+  },
+  {
+   "v": "auspacken",
+   "en": "to unpack",
+   "theme": "Kochen, Essen & Auspacken zu Hause",
+   "konj2": "packte aus · würde auspacken",
+   "konj2_note": "trennbar + regelmäßig — Partizip 'aus·ge·packt', die Vorsilbe bleibt vorne: 'ausgepackt'",
+   "part2": "hat ausgepackt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Ich habe heute Morgen die Geschenke ausgepackt.",
+     "en": "I unpacked the presents this morning."
+    }
+   ]
+  },
+  {
+   "v": "decken",
+   "en": "to set (the table), to cover",
+   "theme": "Kochen, Essen & Auspacken zu Hause",
+   "konj2": "deckte · würde decken",
+   "konj2_note": "regelmäßig — Konj II = Präteritum; feste Wendung: 'den Tisch decken'",
+   "part2": "hat gedeckt",
+   "irregular": false,
+   "sentences": [
+    {
+     "de": "Wir haben den Tisch mit Kerzen gedeckt.",
+     "en": "We set the table with candles."
+    }
+   ]
+  },
+  {
+   "v": "freigeben",
+   "en": "to release, to approve (a patch, a version)",
+   "theme": "Kochen, Essen & Auspacken zu Hause",
+   "konj2": "gäbe frei · würde freigeben",
+   "konj2_note": "trennbar + unregelmäßig (gibt frei · gab frei) — Partizip 'frei·ge·geben'",
+   "part2": "hat freigegeben",
+   "irregular": true,
+   "sentences": [
+    {
+     "de": "Vorgestern habe ich den letzten Patch freigegeben.",
+     "en": "The day before yesterday I released the last patch."
+    }
+   ]
   }
  ],
  "words": [
@@ -7201,9 +7246,9 @@
   }
  ],
  "stats": {
-  "verbs": 143,
+  "verbs": 146,
   "words": 589,
-  "sentences": 261,
+  "sentences": 264,
   "themes": [
    "Anreise & Besuch zu Weihnachten",
    "Arbeit & Meetings",
@@ -7232,6 +7277,7 @@
    "Haushalt & Kochen",
    "Haushalt & Ordnung",
    "Kochen & Essen",
+   "Kochen, Essen & Auspacken zu Hause",
    "Kochen, essen und bestellen",
    "Meetings & Termine",
    "Probleme finden & beheben",
@@ -7256,5 +7302,5 @@
    "Zugfahrt & Dienstreise"
   ]
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
