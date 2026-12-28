@@ -2663,6 +2663,44 @@
           "en": "The day before yesterday I released the last patch."
         }
       ]
+    },
+    {
+      "v": "aussteigen",
+      "en": "to get out, to get off (a bus, a train)",
+      "theme": "Winter, Arbeitsweg & Termine",
+      "konj2": "stiege aus · würde aussteigen",
+      "konj2_note": "trennbar + unregelmäßig (steigt aus · stieg aus), Perfekt mit sein — 'aus' + Dativ: aus dem Bus aussteigen",
+      "part2": "ist ausgestiegen",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "An der Haltestelle bin ich schnell wieder ausgestiegen.",
+          "en": "At the stop I quickly got off again."
+        },
+        {
+          "de": "Der Zug ist zu spät angekommen, deshalb bin ich an der nächsten Haltestelle ausgestiegen und habe das Meeting verschoben.",
+          "en": "The train arrived late, so I got off at the next stop and postponed the meeting."
+        }
+      ]
+    },
+    {
+      "v": "mitbringen",
+      "en": "to bring along",
+      "theme": "Winter, Arbeitsweg & Termine",
+      "konj2": "brächte mit · würde mitbringen",
+      "konj2_note": "trennbar + unregelmäßig (bringt mit · brachte mit) — Konj II mit Umlaut: 'brächte'",
+      "part2": "hat mitgebracht",
+      "irregular": true,
+      "sentences": [
+        {
+          "de": "Meine Nachbarin hat mir eine warme Mütze mitgebracht.",
+          "en": "My neighbour brought me a warm hat."
+        },
+        {
+          "de": "Ein Kollege hat heißen Tee ins Büro mitgebracht.",
+          "en": "A colleague brought hot tea to the office."
+        }
+      ]
     }
   ]
 }
